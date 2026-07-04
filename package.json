@@ -1,0 +1,31 @@
+{
+  "name": "dotwhy-cli",
+  "version": "0.1.0",
+  "description": "Trace a shell dotfile chain and find out which file:line actually set an alias, env var, or PATH entry",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "dotwhy": "./bin/dotwhy.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "trace.sh"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "shell",
+    "dotfiles",
+    "zshrc",
+    "bashrc",
+    "cli",
+    "debugging"
+  ],
+  "author": "Async360",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
